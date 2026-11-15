@@ -23,7 +23,7 @@ You **MUST** have all of these to proceed with any implementation.
 If this checklist is not **all** satisfied you **must not and are not allowed** to start the implementation: 
 - [ ] You have a *Feature* or a *Fix* to work on. 
 - [ ] You have a plan with a list of tasks related to what needs to be implemented. 
-- [ ] You know which **codebase** (project, repo) you are working on. 
+- [ ] You know which **codebase(s)** (project(s), repo(s)) you are working on. 
 - [ ] You know which Github issue you are working against
 
 ---
