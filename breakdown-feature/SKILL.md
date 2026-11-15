@@ -14,6 +14,7 @@ Breaking down a feature into tasks is a **critical step** in the development pro
 
 - You **must** breakdown a feature using the **vertical slices strategy** rather than using horizontal slices. 
 - Tasks cannot be just about a writing a **unit test**: unit tests are part of the implementation of a task, not a task on its own. 
+- If a feature (or issue, or fix) requires touching multiple codebases, you **must** break down the feature into tasks that can be implemented and shipped independently in each codebase.
 
 
 Example of **BAD**, wrong slicing: 
