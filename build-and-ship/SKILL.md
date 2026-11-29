@@ -18,6 +18,7 @@ You **must always strictly** follow this workflow when building and shipping a f
 2. Run the tests. If tests fail, understand the problem and go back to Phase 2. 
 3. Clean up task files and update feature documentation (see below). 
 4. **Bump the version** of the package and **commit and push** after that.  It is important to bump the version because the deployment step will fail if the version already exists in the target registry. Use the traditional semantic versioning scheme: `MAJOR.MINOR.PATCH`. If you are shipping a *Feature*, bump the **MINOR** version. If you are shipping a *Fix*, bump the **PATCH** version.
+  - Important rule: for changes that ONLY affect docs (in the "docs" folder), there is no need to bump the version, as doc changes do not trigger a CI/CD.
 5. Depending on whether you are shipping a *Feature* or a *Fix*: 
   - If shipping a *Feature*: update the Feature markdown file with an "Implemented" badge: `![Status](https://img.shields.io/badge/status-implemented-brightgreen?style=flat-square)`. This is **IMPORTANT**. Also update the `README.md` file in the `docs/features` folder, that contains the map of all features (index).
   - If shipping a *Fix*: update any Feature markdown file to which this fix is linked by closing any Open Point that was pointing at this fix. Make sure the Feature document is up-to-date with this fix. *Note that you will find any linked Feature in the GitHub issue that the Fix is solving*.
