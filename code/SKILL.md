@@ -55,6 +55,7 @@ You **must always strictly** follow this workflow when implementing a feature:
     3. Switch back to **Package Mode**. Again, you **MUST** use the `switching-toto-react-mode` skill for that. 
 
 **You MUST adhere to my Coding Standards**: 
+- In any language, **ALWAYS** follow my design principles, that are described in `coding-standards/design-principles.md` in the `nicolasances/sdlc-agent-specs` GitHub repo. They describe how I want code to be structured and modularized. It is VERY IMPORTANT to follow these principles.
 - When coding in python, you **MUST** first read the `coding-standards/python-coding-standards.md` instructions in the `nicolasances/sdlc-agent-specs` GitHub repo.
 - When coding in typescript (NodeJS), you **MUST** first read the `coding-standards/node-coding-standards.md` instructions in the `nicolasances/sdlc-agent-specs` GitHub repo.
 - When building a microservice (i.e. a backend microservice), you **MUST** first read the `coding-standards/toto-microservice-development.md` instructions in the `nicolasances/sdlc-agent-specs` GitHub repo.
