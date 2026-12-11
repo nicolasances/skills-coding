@@ -64,7 +64,6 @@ You **must always strictly** follow this workflow when implementing a feature:
 
 ## Acceptance Criteria 
 - [ ] You have used either the `front-end-development` skill or the `test-driven-development` skill to implement the feature, **or both**, depending on the type of change you're making.
-- [ ] If making changes to `toto-react`, you have used the `switch-toto-react-mode` skill.
 - [ ] You have made the final report on implemented tasks. All tasks have a commit Id.
 
 **RED FLAGS**: 
@@ -72,5 +71,4 @@ You **must always strictly** follow this workflow when implementing a feature:
 - You are modifying backend code or frontend non-UI code (e.g. core logic) without implmenting tests using the `test-driven-development` skill
 - You are building a backend microservice without having read the `coding-standards/toto-microservice-development.md` instructions in the `nicolasances/sdlc-agent-specs` GitHub repo.
 - You have a single big commit that contains all the changes for an issue instead of multiple smaller commits that each represent a logical increment of work.
-- You are making a change to `toto-react` without having used the `switch-toto-react-mode` skill.
 - There is no final report
