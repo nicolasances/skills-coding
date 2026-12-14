@@ -31,6 +31,7 @@ You **must always strictly** follow this workflow when preparing the implementat
 
 1. Check that all relevant codebases are available in the local environment. If not, clone them from Github. Always clone the `main` branch. If the codebase is already cloned, make sure it is up to date with the `main` branch and that it is not in a feature branch. 
 2. Read the codebases to understand current state
+If you believe you need additional repos from nicolasances cloned to be able to better understand or implement the issue, do so. 
 3. Read any relevant feature description to understand the context of the fix. 
 4. Breakdown the fix into a plan: a series of changes you will need to implement. **Prepare a task list**. You **MUST** use the `breakdown-feature`skill to breakdown a fix into tasks. Once you have the tasks, make the plan as a task list.
 5. For each codebase that needs to be modified, **create a feature branch**. Feature branches must start with `feature/<something>`. Note that feature branches are used whether it is a fix or a feature.
