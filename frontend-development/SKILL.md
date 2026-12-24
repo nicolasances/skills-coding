@@ -126,6 +126,11 @@ toto-design already decides colors, radii, shadows and spacing. Do not add your 
 - [ ] Color is never the only signal of a state (add text or an icon).
 - [ ] Everything clickable is reachable and usable with the keyboard.
 
+### Testing
+
+- [ ] Do **not** write tests for UI components (rendering). 
+- [ ] Keep logic out of components: put it in plain functions or classes, and test those with the `test-driven-development` skill.
+
 ## Red Flags
 
 - Any raw color, arbitrary value or inline style (see step 5)
@@ -135,4 +140,5 @@ toto-design already decides colors, radii, shadows and spacing. Do not add your 
 - A generic new component not marked as a toto-design candidate
 - Components with more than 200 lines (split them)
 - Missing error, loading or empty states
+- Tests that render a component and assert on its output
 - Finishing without the drift check

@@ -22,11 +22,11 @@ Write a failing test before writing the code that makes it pass. For bug fixes, 
 - Pure configuration changes
 - Documentation updates
 - Static content changes that have no behavioral impact
-- Pure-UI changes that can be verified visually without ambiguity 
+- UI rendering: what a component shows and how it looks. See `what-to-test.md`
 - If a test requires a mock browser or a real browser environment
 
 **Tests you should NEVER write:**
-- Any test that is reported in the `what-to-test.md` file in the skill folder as "not to be tested". 
+- Any test that is reported in the `what-to-test.md` file in the skill folder as "not to be tested". You **must** read `what-to-test.md` before writing any test. It **overrides** everything else in this skill.
 - Tests that require you to have access to a database instance. Avoid those. 
 When these guidelines define that a test should not be written, just move to implementation. 
 
@@ -266,7 +266,6 @@ This separation ensures the test is written without knowledge of the fix, making
 | Rationalization | Reality |
 |---|---|
 | "I'll write tests after the code works" | You won't. And tests written after the fact test implementation, not behavior. |
-| "This is too simple to test" | Simple code gets complicated. The test documents the expected behavior. |
 | "Tests slow me down" | Tests slow you down now. They speed you up every time you change the code later. |
 | "I tested it manually" | Manual testing doesn't persist. Tomorrow's change might break it with no way to know. |
 | "The code is self-explanatory" | Tests ARE the specification. They document what the code should do, not what it does. |
@@ -275,7 +274,8 @@ This separation ensures the test is written without knowledge of the fix, making
 
 ## Red Flags
 
-- Writing code without any corresponding tests
+- Writing **logic** without corresponding tests
+- Tests that render a component and assert on its output
 - Tests that pass on the first run (they may not be testing what you think)
 - "All tests pass" but no tests were actually run
 - Bug fixes without reproduction tests
@@ -288,7 +288,7 @@ This separation ensures the test is written without knowledge of the fix, making
 
 After completing any implementation:
 
-- [ ] Every new behavior has a corresponding test
+- [ ] Every new behavior that `what-to-test.md` does not exclude has a corresponding test
 - [ ] All tests pass: `npm test`
 - [ ] Bug fixes include a reproduction test that failed before the fix
 - [ ] Test names describe the behavior being verified
